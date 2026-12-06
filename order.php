@@ -6,7 +6,7 @@
         if(isset($_GET['food_id']))
         {
             //Get the Food id and details of the selected food
-            $food_id = $_GET['food_id'];
+            $food_id = (int) $_GET['food_id'];
 
             //Get the DEtails of the SElected Food
             $sql = "SELECT * FROM tbl_food WHERE id=$food_id";
