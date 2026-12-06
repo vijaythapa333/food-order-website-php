@@ -6,7 +6,7 @@
         if(isset($_GET['category_id']))
         {
             //Category id is set and get the id
-            $category_id = $_GET['category_id'];
+            $category_id = (int) $_GET['category_id'];
             // Get the CAtegory Title Based on Category ID
             $sql = "SELECT title FROM tbl_category WHERE id=$category_id";
 
